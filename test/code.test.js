@@ -1,4 +1,4 @@
-// Chạy: node --test test/
+// Chạy: node --test test/code.test.js
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert/strict');

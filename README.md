@@ -32,7 +32,7 @@ Script dùng `@OnlyCurrentDoc`, nên chỉ xin quyền với đúng bảng tính
 ## Chạy test
 
 ```
-node --test test/
+node --test test/code.test.js
 ```
 
 Cần Node 18 trở lên, không cần cài thêm gói nào. Test nạp `Code.gs` vào một `vm` context có các dịch vụ Apps Script giả lập, trong đó `appendRow` đọc chuỗi ngày ISO thành ngày giờ giống Google Sheets.
